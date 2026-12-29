@@ -300,13 +300,17 @@ Firebase configuration and hosting settings are managed through the root Firebas
 - Private credentials and service account keys must never be committed to the repository.
 - Administrative access should be restricted to authorized users.
 
-## 👩‍💻 Developer
+## 👥 Development Team
 
-**Ella Enriquez**
+**CODEPLAY DEVELOPERS**
 
-Software Developer | Full-Stack Web Development
-
-GitHub: [@calistoe](https://github.com/calistoe)
+**Team Members:**
+- Mico Gutang
+- Ysa Casanova
+- Ella Enriquez
+- Isabel Macamus
+- Alexandra Rodriguez
+- Daniel de Guzman
 
 ## 📄 License
 
